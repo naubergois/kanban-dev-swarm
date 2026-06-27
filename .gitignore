@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/
+workspace/*
+!workspace/ggtic-site/
+workspace/ggtic-site/api/.venv/
+workspace/ggtic-site/api/inscricoes.json
+workspace/ggtic-site/api/__pycache__/
+*.egg-info/
+dist/
+build/

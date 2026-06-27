@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Módulos | Orquestração de Agentes — GGTIC</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">GGTIC</span>
+        <span class="logo-sub">Orquestração de Agentes</span>
+      </a>
+      <nav>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#inscricao" class="btn btn-sm">Inscreva-se</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <p class="eyebrow">Cronograma · 32 horas</p>
+      <h1>Módulos do curso</h1>
+      <p class="section-intro">Cada módulo tem 4 horas — 2h teoria aplicada + 2h laboratório guiado.</p>
+
+      <div class="module-grid detailed">
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 01</span>
+          <h2>Fundamentos de agentes LLM</h2>
+          <p class="mod-meta">4h · Presencial híbrido</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Diferenciar agente único vs. sistemas multiagente</li>
+            <li>Mapear ciclo percepção → raciocínio → ação → memória</li>
+            <li>Avaliar quando orquestrar vs. automatizar com script</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Diagrama de arquitetura do seu primeiro agente de domínio.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 02</span>
+          <h2>LangChain e ferramentas</h2>
+          <p class="mod-meta">4h</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Construir chains e agents com tools customizadas</li>
+            <li>Structured output com Pydantic</li>
+            <li>Integrar APIs externas de forma segura</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Agente com 3+ tools e validação de schema.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 03</span>
+          <h2>LangGraph e grafos de estado</h2>
+          <p class="mod-meta">4h</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Modelar fluxos com nós, arestas e estado tipado</li>
+            <li>Implementar handoffs entre agentes especializados</li>
+            <li>Padrão supervisor para roteamento de intenções</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Grafo LangGraph com pelo menos 4 nós e checkpoint.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 04</span>
+          <h2>Orquestração multiagente</h2>
+          <p class="mod-meta">4h</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>CrewAI: roles, tasks e processos hierárquicos</li>
+            <li>Comparar broadcast, pipeline e handoff</li>
+            <li>Delegação dinâmica por competência</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Crew de 3 agentes resolvendo caso de negócio real.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 05</span>
+          <h2>Memória e RAG com ChromaDB</h2>
+          <p class="mod-meta">4h</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Memória episódica, semântica e de trabalho</li>
+            <li>Indexar documentos e recuperar contexto relevante</li>
+            <li>Evitar alucinação com grounding em evidências</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Pipeline RAG + ChromaDB integrado ao grafo.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 06</span>
+          <h2>MCP e integração de ferramentas</h2>
+          <p class="mod-meta">4h</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Model Context Protocol: servidores, tools e resources</li>
+            <li>Conectar agentes a bases, browsers e APIs via MCP</li>
+            <li>Segurança e limites de permissão</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Agente consumindo 2+ servidores MCP.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 07</span>
+          <h2>Swarms em produção</h2>
+          <p class="mod-meta">4h</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Ruflo / AgentDB: memória hierárquica e roteamento</li>
+            <li>Observabilidade: logs, tracing e métricas</li>
+            <li>Deploy, custos e governança de LLM</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Checklist de produção + dashboard de monitoramento.</p>
+        </article>
+
+        <article class="module-card detailed">
+          <span class="mod-num">Módulo 08</span>
+          <h2>Projeto final — Kanban Scrum</h2>
+          <p class="mod-meta">4h · Apresentação</p>
+          <h4>Objetivos</h4>
+          <ul>
+            <li>Time de agentes processando cards de um board Scrum</li>
+            <li>Fluxo backlog → doing → review → done</li>
+            <li>Demonstração ao vivo para banca GGTIC</li>
+          </ul>
+          <h4>Entregáveis</h4>
+          <p>Repositório + vídeo demo + retrospectiva do squad de agentes.</p>
+        </article>
+      </div>
+
+      <p class="text-center" style="margin-top: 2rem">
+        <a href="index.html#inscricao" class="btn btn-primary">Quero me inscrever</a>
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong>GGTIC</strong><p>contato@ggtic.org.br</p></div>
+      <div><a href="index.html">← Voltar à página inicial</a></div>
+    </div>
+  </footer>
+</body>
+</html>

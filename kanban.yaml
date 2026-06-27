@@ -1,0 +1,52 @@
+columns:
+  - id: backlog
+    title: Backlog
+  - id: todo
+    title: A fazer
+  - id: doing
+    title: Em progresso
+  - id: review
+    title: Em revisão
+  - id: done
+    title: Concluído
+
+cards:
+  - id: GGTIC-001
+    title: Landing page do curso de Orquestração de Agentes
+    column: done
+    assignee: frontend-dev
+    priority: critical
+    labels: [frontend, landing, ggtic]
+    description: Landing em workspace/ggtic-site/index.html
+
+  - id: GGTIC-002
+    title: Página de módulos e cronograma
+    column: done
+    assignee: frontend-dev
+    priority: high
+    labels: [frontend, modulos]
+    description: modulos.html com 8 módulos completos
+
+  - id: GGTIC-003
+    title: Backend FastAPI para inscrições
+    column: done
+    assignee: backend-dev
+    priority: high
+    labels: [api, backend, fastapi]
+    description: api/main.py com POST /api/inscricoes e GET /health
+
+  - id: GGTIC-004
+    title: Integrar formulário frontend com API
+    column: done
+    assignee: fullstack-dev
+    priority: medium
+    labels: [integracao]
+    description: app.js conectado ao POST /api/inscricoes
+
+  - id: GGTIC-005
+    title: Testes e documentação do site GGTIC
+    column: done
+    assignee: qa-engineer
+    priority: medium
+    labels: [test, docs]
+    description: api/test_api.py + README.md
